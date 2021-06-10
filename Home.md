@@ -11,8 +11,6 @@ Welcome to the DenFramtidaSupergruppen wiki!
 
 ## Definition of Done (när är en issue klar)
 
-* Tester skrivna
-* Tester gröna
 * Feature dokumenterad (om dokumentation behövs)
 * Har blivit reviewad och godkänd av minst en kollega
 
